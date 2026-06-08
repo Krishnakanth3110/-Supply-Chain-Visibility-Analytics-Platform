@@ -1,3 +1,4 @@
+
 # 🚚 Supply Chain Visibility & Analytics Platform
 
 > **Enterprise supply chain intelligence platform** that transformed logistics operations for a global turbine manufacturer by providing real-time shipment tracking, supplier reliability analytics, and predictive inventory management across 50+ supplier networks.
@@ -10,6 +11,7 @@
 [![Python](https://img.shields.io/badge/Python-3.9%2B-blue?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 
 ---
+<img width="1536" height="1024" alt="ChatGPT Image Jun 6, 2026, 04_46_35 PM" src="https://github.com/user-attachments/assets/d79764dc-e3a0-4e8d-b7b2-93b2ccd80a39" />
 
 ## 📋 Table of Contents
 
