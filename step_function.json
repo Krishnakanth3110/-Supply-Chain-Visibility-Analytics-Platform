@@ -1,0 +1,173 @@
+{
+  "Comment": "Step Function for SCM processing, Silver ETL (serial with status check), and Gold ETL.",
+  "StartAt": "ExtractSCMFiles",
+  "States": {
+    "ExtractSCMFiles": {
+      "Type": "Task",
+      "Resource": "arn:aws:lambda:us-east-2:509399637194:function:lambda_extract_scm_files",
+      "ResultPath": "$.lambda_result",
+      "Next": "RunSilverDimensionJob",
+      "Catch": [
+        {
+          "ErrorEquals": [
+            "States.TaskFailed"
+          ],
+          "Next": "HandleFailure"
+        }
+      ]
+    },
+    "RunSilverDimensionJob": {
+      "Type": "Task",
+      "Resource": "arn:aws:states:::glue:startJobRun",
+      "Parameters": {
+        "JobName": "create_silver_dimension_data",
+        "Arguments": {
+          "--S3_INPUT_PATHS.$": "$.lambda_result.S3_INPUT_PATHS"
+        }
+      },
+      "ResultPath": "$.dimension_job",
+      "Next": "WaitBeforeCheckSilverDimension"
+    },
+    "WaitBeforeCheckSilverDimension": {
+      "Type": "Wait",
+      "Seconds": 30,
+      "Next": "GetSilverDimensionStatus"
+    },
+    "GetSilverDimensionStatus": {
+      "Type": "Task",
+      "Resource": "arn:aws:states:::aws-sdk:glue:getJobRun",
+      "Parameters": {
+        "JobName": "create_silver_dimension_data",
+        "RunId.$": "$.dimension_job.JobRunId"
+      },
+      "ResultPath": "$.dimension_status",
+      "Next": "IsSilverDimensionCompleted"
+    },
+    "IsSilverDimensionCompleted": {
+      "Type": "Choice",
+      "Choices": [
+        {
+          "Variable": "$.dimension_status.JobRun.JobRunState",
+          "StringEquals": "SUCCEEDED",
+          "Next": "RunSilverFactJob"
+        },
+        {
+          "Variable": "$.dimension_status.JobRun.JobRunState",
+          "StringEquals": "FAILED",
+          "Next": "HandleFailure"
+        },
+        {
+          "Variable": "$.dimension_status.JobRun.JobRunState",
+          "StringEquals": "Stopped",
+          "Next": "HandleFailure"
+        }
+      ],
+      "Default": "WaitBeforeCheckSilverDimension"
+    },
+    "RunSilverFactJob": {
+      "Type": "Task",
+      "Resource": "arn:aws:states:::glue:startJobRun",
+      "Parameters": {
+        "JobName": "create_silver_fact_table",
+        "Arguments": {
+          "--S3_INPUT_PATHS.$": "$.lambda_result.S3_INPUT_PATHS"
+        }
+      },
+      "ResultPath": "$.fact_job",
+      "Next": "WaitBeforeCheckSilverFact"
+    },
+    "WaitBeforeCheckSilverFact": {
+      "Type": "Wait",
+      "Seconds": 30,
+      "Next": "GetSilverFactStatus"
+    },
+    "GetSilverFactStatus": {
+      "Type": "Task",
+      "Resource": "arn:aws:states:::aws-sdk:glue:getJobRun",
+      "Parameters": {
+        "JobName": "create_silver_fact_table",
+        "RunId.$": "$.fact_job.JobRunId"
+      },
+      "ResultPath": "$.fact_status",
+      "Next": "IsSilverFactCompleted"
+    },
+    "IsSilverFactCompleted": {
+      "Type": "Choice",
+      "Choices": [
+        {
+          "Variable": "$.fact_status.JobRun.JobRunState",
+          "StringEquals": "SUCCEEDED",
+          "Next": "RunGoldETLJob"
+        },
+        {
+          "Variable": "$.fact_status.JobRun.JobRunState",
+          "StringEquals": "FAILED",
+          "Next": "HandleFailure"
+        },
+        {
+          "Variable": "$.fact_status.JobRun.JobRunState",
+          "StringEquals": "Stopped",
+          "Next": "HandleFailure"
+        }
+      ],
+      "Default": "WaitBeforeCheckSilverFact"
+    },
+    "RunGoldETLJob": {
+      "Type": "Task",
+      "Resource": "arn:aws:states:::glue:startJobRun",
+      "Parameters": {
+        "JobName": "create_gold_aggregated_tables"
+      },
+      "ResultPath": "$.gold_job",
+      "Next": "WaitBeforeCheckGold"
+    },
+    "WaitBeforeCheckGold": {
+      "Type": "Wait",
+      "Seconds": 30,
+      "Next": "GetGoldStatus"
+    },
+    "GetGoldStatus": {
+      "Type": "Task",
+      "Resource": "arn:aws:states:::aws-sdk:glue:getJobRun",
+      "Parameters": {
+        "JobName": "create_gold_aggregated_tables",
+        "RunId.$": "$.gold_job.JobRunId"
+      },
+      "ResultPath": "$.gold_status",
+      "Next": "IsGoldCompleted"
+    },
+    "IsGoldCompleted": {
+      "Type": "Choice",
+      "Choices": [
+        {
+          "Variable": "$.gold_status.JobRun.JobRunState",
+          "StringEquals": "SUCCEEDED",
+          "Next": "EndWorkflow"
+        },
+        {
+          "Variable": "$.gold_status.JobRun.JobRunState",
+          "StringEquals": "FAILED",
+          "Next": "HandleFailure"
+        },
+        {
+          "Variable": "$.gold_status.JobRun.JobRunState",
+          "StringEquals": "Stopped",
+          "Next": "HandleFailure"
+        }
+      ],
+      "Default": "WaitBeforeCheckGold"
+    },
+    "EndWorkflow": {
+      "Type": "Pass",
+      "End": true
+    },
+    "HandleFailure": {
+      "Type": "Task",
+      "Resource": "arn:aws:lambda:us-east-2:509399637194:function:lambda_glue_error_handler",
+      "Parameters": {
+        "errorDetails.$": "$"
+      },
+      "End": true
+    }
+  }
+}

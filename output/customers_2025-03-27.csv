@@ -1,0 +1,418 @@
+FirstName,LastName,CompanyName,EmailAddress,Phone,CustomerID,AddressLine1,City,CountryRegion,PostalCode
+Dirk,Bruno,Custom Accessories Company,dirk0@adventure-works.com,817-555-0114,29601,251 Indell Lane,Brampton,Canada,L6W 2T7
+Patricia,Doyle,Racing Bike Outlet,patricia0@adventure-works.com,899-555-0134,29719,225 South 314th Street,Federal Way,United States,98003
+John,Evans,Real Sporting Goods,john17@adventure-works.com,581-555-0172,29744,7709 West Virginia Avenue,Phoenix,United States,85004
+Cheryl,Herring,Small Bike Shop,cheryl0@adventure-works.com,158-555-0154,29834,Corp Ofc Accts Payable,El Segundo,United States,90245
+Valerie,Hendricks,First Bike Store,valerie0@adventure-works.com,859-555-0140,29827,Kansas City Factory Outlet,Odessa,United States,64076
+Yale,Li,Rapid Bikes,yale0@adventure-works.com,316-555-0138,29950,992 St Clair Ave East,Jasper,Canada,M4B 1V7
+Roger,Lengel,Authorized Bike Sales and Rental,roger1@adventure-works.com,947-555-0143,29942,490 Ne 4th St,Renton,United States,98055
+Mae,Black,Historic Bicycle Sales,mae1@adventure-works.com,264-555-0143,29566,Redford Plaza,Redford,United States,48239
+Lola,McCarthy,Closeout Boutique,lola0@adventure-works.com,173-555-0151,29997,1050 Oak Street,Seattle,United States,98104
+Anthony,Chor,Extreme Riding Supplies,anthony0@adventure-works.com,429-555-0145,29660,Riverside,Sherman Oaks,United States,91403
+Rudolph,Dillon,Sundry Sporting Goods,rudolph0@adventure-works.com,722-555-0169,29714,595 Burning Street,Vancouver,Canada,V7L 4J4
+Gregory,Alderson,Family's Favorite Bike Shop,gregory0@adventure-works.com,968-555-0153,29503,26910 Indela Road,Montreal,Canada,H1Y 2H5
+Gregory,Alderson,Family's Favorite Bike Shop,gregory0@adventure-works.com,968-555-0153,29503,25981 College Street,Montreal,Canada,H1Y 2H5
+Sandeep,Kaliyath,Weekend Bike Tours,sandeep1@adventure-works.com,495-555-0113,29893,630 N. Capitol Ave.,San Jose,United States,95112
+Alan,Brewer,Lots of Bikes Storehouse,alan1@adventure-works.com,494-555-0134,29583,4255 East Lies Road,Carol Stream,United States,60188
+Yao-Qiang,Cheng,This Area Sporting Goods,yao-qiang0@adventure-works.com,344-555-0181,29654,25 N State St,Chicago,United States,60610
+Scott,MacDonald,Yellow Bicycle Company,scott7@adventure-works.com,470-555-0171,29974,St. Louis Marketplace,Saint Louis,United States,63103
+Nkenge,McLin,Some Discount Store,nkenge0@adventure-works.com,158-555-0123,30004,Frontier Mall,Cheyenne,United States,82001
+Billy,Trent,Quick Parts and Service,billy0@adventure-works.com,882-555-0115,30087,"99954 Boul. Laurier, Local 060, Place",Sainte-Foy,Canada,G1W
+Pei,Chow,Thrilling Bike Tours,pei0@adventure-works.com,789-555-0184,29653,4660 Rodeo Road,Santa Fe,United States,87501
+Diane,Krane,"Fabrikam Inc., West",diane4@adventure-works.com,224-555-0126,29891,46460 West Oaks Drive,Novi,United States,48375
+Deepak,Kumar,Outdoor Aerobic Systems Company,deepak0@adventure-works.com,1 (11) 500 555-0122,29926,255 Irving Street,London,United Kingdom,C2H 7AU
+Judy,Lundahl,Leading Sales & Repair,judy1@adventure-works.com,260-555-0130,29967,25149 Howard Dr,West Chicago,United States,60185
+Teresa,Atkinson,Extended Bike Sales,teresa0@adventure-works.com,129-555-0110,29525,The Citadel Commerce Plaza,City Of Commerce,United States,90040
+Gregory,Vanderbout,Convenient Sales and Service,gregory1@adventure-works.com,684-555-0134,30105,950 Gateway Street,Springfield,United States,97477
+Esther,Valle,Large Bike Shop,esther0@adventure-works.com,481-555-0131,30098,600 Boul. Rene-levesque Ouest,Montreal,Canada,H1Y 2H7
+June,Brunner,Online Bike Sellers,june0@adventure-works.com,249-555-0172,29600,678 Eastman Ave.,Midland,United States,48640
+Juanita,Holman,Affordable Sports Equipment,juanita0@adventure-works.com,996-555-0196,29853,Lake Elisnor Place,Lake Elsinore,United States,92530
+Timothy,Burnett,Farthest Bike Store,timothy0@adventure-works.com,251-555-0172,29608,45259 Canada Way,Burnaby,Canada,V5G 4S4
+Michael,Galos,Riding Excursions,michael15@adventure-works.com,912-555-0149,29768,West Park Plaza,Irvine,United States,92614
+Gustavo,Camargo,Uttermost Bike Shop,gustavo1@adventure-works.com,1 (11) 500 555-0118,29618,Ellesfield Ave,Bracknell,United Kingdom,RG12 8TB
+Denean,Ison,Express Bike Services,denean0@adventure-works.com,1 (11) 500 555-0127,29868,"586 Fulham Road,",London,United Kingdom,SW6 SBY
+Elizabeth,Keyser,Acceptable Sales & Service,elizabeth2@adventure-works.com,656-555-0173,29905,"6400, 888 - 3rd Avenue",Calgary,Canada,T2P 2G8
+A.,Leonetti,Two-Seater Bikes,a0@adventure-works.com,645-555-0193,29943,5700 Legacy Dr,Plano,United States,75074
+Yuhong,Li,Nearby Sporting Goods,yuhong1@adventure-works.com,1 (11) 500 555-0176,29952,Bradford,W. York,United Kingdom,BD1 4SJ
+Mike,Hines,First Cycle Store,mike3@adventure-works.com,454-555-0160,29842,25250 N 90th St,Scottsdale,United States,85257
+Phyllis,Huntsman,Hardware Components,phyllis1@adventure-works.com,153-555-0195,29861,99 Front Street,Minneapolis,United States,55402
+Phyllis,Huntsman,Hardware Components,phyllis1@adventure-works.com,153-555-0195,29861,City Center,Minneapolis,United States,55402
+Richard,Irwin,Rental Bikes,richard4@adventure-works.com,367-555-0124,29866,"99828 Routh Street, Suite 825",Dallas,United States,75201
+Joy,Koski,Scooters and Bikes Store,joy0@adventure-works.com,810-555-0198,29921,258101 Nw Evergreen Parkway,Beaverton,United States,97005
+Matthias,Berndt,Number 1 Supply,matthias1@adventure-works.com,384-555-0169,29560,Escondido,Escondido,United States,92025
+Frances,Giglio,Standard Bikes,frances1@adventure-works.com,692-555-0136,29780,9979 Bayview Drive,Barrie,Canada,L4N
+Phyllis,Thomas,Red Bicycle Company,phyllis2@adventure-works.com,667-555-0112,30067,"99, Rue Saint-pierre",Pnot-Rouge,Canada,J1E 2T7
+Thomas,Armstrong,Resale Services,thomas1@adventure-works.com,226-555-0146,29522,Fox Hills,Culver City,United States,90232
+Kathy,Marcovecchio,Official Parts Shop,kathy0@adventure-works.com,942-555-0141,29981,9905 Three Rivers Drive,Kelso,United States,98626
+Stephen,Mew,Recommended Bicycles,stephen4@adventure-works.com,399-555-0114,30010,250 Kingsbridge Garden Circle,Mississauga,Canada,L5B 3V4
+Julie,Taft-Rider,Bicycle Lines Distributors,julie1@adventure-works.com,145-555-0194,30055,6996 South Lindbergh,Saint Louis,United States,63103
+Gary,Suess,Downhill Bicycle Specialists,gary5@adventure-works.com,1 (11) 500 555-0199,30044,725a The Arches,Berks,United Kingdom,SL4 1RH
+Marcia,Sultan,Top Sports Supply,marcia0@adventure-works.com,613-555-0116,30048,251420a 170th Street,Edmonton,Canada,T5
+Caroline,Vicknair,World of Bikes,caroline0@adventure-works.com,695-555-0158,30118,660 Lindbergh,Saint Louis,United States,63103
+Ruth,Choin,Genuine Bike Shop,ruth1@adventure-works.com,273-555-0181,29659,7760 N. Pan Am Expwy,San Antonio,United States,78204
+Lawrence,Hurkett,Retail Sporting Goods,lawrence0@adventure-works.com,129-555-0185,29862,6753 Howard Hughes Parkway,Las Vegas,United States,89106
+Rebecca,Laszlo,Instruments and Parts Company,rebecca2@adventure-works.com,1 (11) 500 555-0155,29932,"Phoenix Way, Cirencester",Gloucestershire,United Kingdom,GL7 1RY
+Michael,Lee,Family Entertainment Center,michael18@adventure-works.com,396-555-0139,29936,25718 Se Sunnyside Rd,Clackamas,United States,97015-6403
+Jacob,Dean,Finer Riding Supplies,jacob0@adventure-works.com,767-555-0151,29698,#9900 2700 Production Way,Burnaby,Canada,V5A 4X1
+Kerim,Hanif,Bike World,kerim0@adventure-works.com,216-555-0122,29809,60025 Bollinger Canyon Road,San Ramon,United States,94583
+Derik,Stenerson,Black Bicycle Company,derik0@adventure-works.com,441-555-0144,30032,Factory Merchants,Branson,United States,65616
+Mihail,Frintu,Retail Cycle Shop,mihail1@adventure-works.com,777-555-0163,29763,Bayshore Mall,Eureka,United States,95501
+Joyce,Jarvis,Paints and Solvents Company,joyce0@adventure-works.com,458-555-0179,29877,955 E. County Line Rd.,Englewood,United States,80110
+Stacey,Cereghino,Fitness Toy Store,stacey0@adventure-works.com,351-555-0131,29646,220 Mercy Drive,Garland,United States,75040
+John,Colon,Two Wheels Cycle Store,john14@adventure-works.com,397-555-0144,29673,77 Beale Street,San Francisco,United States,94109
+Gabriele,Dickmann,Certified Sports Supply,gabriele0@adventure-works.com,835-555-0116,29711,250551 Shellbridge Way,Richmond,Canada,V6B 3P7
+Michael,Vanderhyde,Solid Bike Parts,michael25@adventure-works.com,918-555-0141,30106,Lincoln Square,Arlington,United States,76010
+Grant,Culbertson,Handy Bike Services,grant1@adventure-works.com,859-555-0173,29688,399700 John R. Rd.,Madison Heights,United States,48071
+Raquel,Mello,Remote Bicycle Specialists,raquel0@adventure-works.com,723-555-0124,30007,No. 2000-25080 Beaver Hall Hill,Quebec,Canada,G1R
+Kathie,Flood,Coho Sports,kathie1@adventure-works.com,627-555-0192,29753,705 SE Mall Parkway,Everett,United States,98201
+David,Hodgson,Good Toys,david16@adventure-works.com,969-555-0117,29847,99700 Bell Road,Auburn,United States,95603
+Kevin,Liu,Eastside Department Store,kevin5@adventure-works.com,926-555-0164,29957,9992 Whipple Rd,Union City,United States,94587
+Oscar,Alpuerto,Bold Bike Accessories,oscar0@adventure-works.com,855-555-0174,29511,Rocky Mountain Pines Outlet,Loveland,United States,80537
+Janet,Gates,Modular Cycle Systems,janet1@adventure-works.com,710-555-0173,29772,800 Interchange Blvd.,Austin,United States,78701
+Janet,Gates,Modular Cycle Systems,janet1@adventure-works.com,710-555-0173,29772,165 North Main,Austin,United States,78701
+Scott,Gode,Year-Round Sports,scott4@adventure-works.com,164-555-0145,29787,2583 Se 272nd St,Kent,United States,98031
+Jean,Jordan,Separate Parts Corporation,jean3@adventure-works.com,207-555-0129,29889,440 West Huntington Dr.,Monrovia,United States,91016
+Mete,Goktepe,The New Bike Store,mete0@adventure-works.com,637-555-0120,29788,Hanford Mall,Hanford,United States,93230
+Jésus,Hernandez,Online Bike Warehouse,jésus0@adventure-works.com,214-555-0145,29832,"32605 West 252 Mile Road, Suite 250",Aurora,Canada,L4G 7N6
+Kevin,Kennedy,Fad Outlet,kevin4@adventure-works.com,275-555-0179,29903,2550 Ne Sandy Blvd,Portland,United States,97205
+Mary,Gimmi,Futuristic Sport Distributors,mary6@adventure-works.com,149-555-0196,29783,5525 South Hover Road,Longmont,United States,80501
+Carol,Elliott,Satin Finish Company,carol2@adventure-works.com,847-555-0151,29732,25220 Airline Road,Corpus Christi,United States,78404
+Randall,Boseman,Third Bike Store,randall0@adventure-works.com,383-555-0117,29574,2500 North Stemmons Freeway,Dallas,United States,75201
+Michael,Blythe,Grease and Oil Products Company,michael11@adventure-works.com,126-555-0172,29570,9903 Highway 6 South,Houston,United States,77003
+Reuben,D'sa,Vigorous Exercise Company,reuben1@adventure-works.com,916-555-0137,29722,"9950 Ferrand Drive, 9th Floor",Vancouver,Canada,M4B 1V4
+John,Emory,Roadway Bike Emporium,john16@adventure-works.com,691-555-0149,29737,Medford,Medford,United States,97504
+Mary,Alexander,Certified Bicycle Supply,mary7@adventure-works.com,344-555-0133,29873,2345 West Spencer Road,Lynnwood,United States,98036
+Frank,Campbell,Trailblazing Sports,frank4@adventure-works.com,491-555-0132,29938,251340 E. South St.,Cerritos,United States,90703
+Bonnie,Lepro,More Bikes!,bonnie2@adventure-works.com,354-555-0130,29944,25600 E St Andrews Pl,Santa Ana,United States,92701
+James,McCoy,Leather Seat Factory,james12@adventure-works.com,191-555-0151,30000,"9900-6400 Boul, Taschereau",Brossard,Canada,J4Z 1R4
+Raja,Venugopal,Nearby Cycle Shop,raja0@adventure-works.com,1 (11) 500 555-0195,30113,Burgess Hill,West Sussex,United Kingdom,RH15 9UD
+Steven,Brown,Golf and Cycle Store,steven1@adventure-works.com,280-555-0124,29562,5500 Grossmont Center Drive,La Mesa,United States,91941
+Dorothy,Fox,Cash & Carry Bikes,dorothy1@adventure-works.com,191-555-0198,29758,Lakeline Mall,Cedar Park,United States,78613
+Cory,Booth,Remarkable Bike Store,cory0@adventure-works.com,121-555-0157,29531,Eastern Beltway Center,Las Vegas,United States,89106
+Blaine,Dockter,Farthermost Bike Shop,blaine0@adventure-works.com,156-555-0187,29716,99000 S. Avalon Blvd. Suite 750,Carson,United States,90746
+Liza Marie,Stevens,Fitness Department Stores,lizamarie0@adventure-works.com,366-555-0110,30036,7750 E Marching Rd,Scottsdale,United States,85257
+Maciej,Dusza,Roadway Supplies,maciej1@adventure-works.com,962-555-0144,29728,2564 S. Redwood Rd.,Riverton,United States,84065
+Paulo,Lisboa,Elite Bikes,paulo0@adventure-works.com,380-555-0116,29954,Po Box 8259024,Dallas,United States,75201
+Paulo,Lisboa,Elite Bikes,paulo0@adventure-works.com,380-555-0116,29954,9178 Jumping St.,Dallas,United States,75201
+R. Morgan,Mendoza,Friendly Neighborhood Bikes,rmorgan0@adventure-works.com,963-555-0146,30008,Johnson Creek,Johnson Creek,United States,53038
+Krishna,Sunkammurali,Metropolitan Bicycle Supply,krishna1@adventure-works.com,1 (11) 500 555-0177,30050,Paramount House,London,United Kingdom,W1N 9FA
+Denise,Maccietto,Friendly Bike Shop,denise1@adventure-works.com,537-555-0190,29973,Port Huron,Port Huron,United States,48060
+Janeth,Esteves,Central Bicycle Specialists,janeth1@adventure-works.com,1 (11) 500 555-0136,29741,"6 The Farm, Liberty Road",Maidenhead,United Kingdom,SL67RJ
+Andrew,Hill,Eastside Parts Shop,andrew4@adventure-works.com,194-555-0149,29840,7000 Victoria Park Avenue,Vancouver,Canada,M4B 1V4
+Gabriel,Bockenkamp,Moderately-Priced Bikes Store,gabriel0@adventure-works.com,763-555-0145,29571,67 Rainer Ave S,Renton,United States,98055
+Chris,Cannon,Outdoor Sporting Goods,chris5@adventure-works.com,118-555-0131,29623,Lakewood Mall,Lakewood,United States,90712
+Twanna,Evans,Vast Bike Sales and Rental,twanna0@adventure-works.com,554-555-0124,29742,Lewis County Mall,Chehalis,United States,98532
+Ted,Bremer,Raw Materials Inc,ted0@adventure-works.com,962-555-0166,29582,Bldg. 9n/99298,Redmond,United States,98052
+Jovita,Carmody,Sports Commodities,jovita0@adventure-works.com,646-555-0137,29632,253950 N.E. 178th Place,Woodinville,United States,98072
+Rob,Caron,Responsible Bike Dealers,rob2@adventure-works.com,620-555-0117,29635,Ward Parkway Center,Kansas City,United States,64106
+Jeanie,Glenn,Big-Time Bike Store,jeanie0@adventure-works.com,669-555-0149,29784,9909 W. Ventura Boulevard,Camarillo,United States,93010
+Peggy,Justice,Basic Bike Company,peggy0@adventure-works.com,170-555-0189,29890,15 East Main,Port Orchard,United States,98366
+Stanley,Alan,Another Bicycle Company,stanley0@adventure-works.com,156-555-0126,29550,567 Sw Mcloughlin Blvd,Milwaukie,United States,97222
+John,Hanson,Countryside Company,john20@adventure-works.com,107-555-0117,29826,825 W 500 S,Bountiful,United States,84010
+Vassar,Stern,Transport Bikes,vassar0@adventure-works.com,328-555-0123,30033,25130 South State Street,Sandy,United States,84070
+Eddie,Holmes,The Commissary,eddie0@adventure-works.com,570-555-0199,29852,"Bureau 9900 825, Avenue Querbes",Outremont,Canada,H1Y 2G5
+Chris,Maxwell,City Manufacturing,chris6@adventure-works.com,642-555-0187,29991,3025 E Waterway Blvd,Shelton,United States,98584
+Ann,Evans,Summer Sports Place,ann1@adventure-works.com,252-555-0127,29743,Ring Plaza,Norridge,United States,60706
+Karan,Khanna,Fitness Supplies,karan1@adventure-works.com,390-555-0150,29907,755 W Washington Ave Ste D,Sequim,United States,98382
+Kay,Krane,Racing Toys,kay0@adventure-works.com,731-555-0187,29897,9228 Via Del Sol,Phoenix,United States,85004
+Kay,Krane,Racing Toys,kay0@adventure-works.com,731-555-0187,29897,Prime Outlets,Phoenix,United States,85004
+Frank,Miller,Orange Bicycle Company,frank6@adventure-works.com,118-555-0184,30023,123 W. Lake Ave.,Peoria,United States,61606
+Robert,Bernacchi,Safe Cycles Shop,robert4@adventure-works.com,449-555-0176,29559,25915 140th Ave Ne,Bellevue,United States,98004
+Robert,Bernacchi,Safe Cycles Shop,robert4@adventure-works.com,449-555-0176,29559,2681 Eagle Peak,Bellevue,United States,98004
+Payton,Benson,Field Trip Inc,payton0@adventure-works.com,528-555-0183,29554,997000 Telegraph Rd.,Southfield,United States,48034
+Jim,Geist,Two Bike Shops,jim1@adventure-works.com,724-555-0161,29775,35525-9th Street Sw,Puyallup,United States,98371
+Joseph,Mitzner,Engineered Bike Systems,joseph4@adventure-works.com,129-555-0164,30027,123 Camelia Avenue,Oxnard,United States,93030
+Margaret,Vanderkamp,Permanent Finish Products,margaret2@adventure-works.com,265-555-0143,30107,62500 Neil Road,Reno,United States,89502
+Samuel,Agcaoili,Vinyl and Plastic Goods Corporation,samuel0@adventure-works.com,554-555-0110,29494,No. 25800-130 King Street West,Vancouver,Canada,M4B 1V5
+Stefan,Delmarco,Preferred Bikes,stefan0@adventure-works.com,819-555-0186,29703,Incom Sports Center,Ontario,United States,91764
+Cindy,Dodd,Suburban Cycle Shop,cindy0@adventure-works.com,706-555-0140,29717,994 Sw Cherry Park Rd,Troutdale,United States,97060
+Tim,Kim,Consolidated Messenger,tim0@adventure-works.com,244-555-0115,29911,25 Danger Street West,Vancouver,Canada,M4B 1V5
+Cecelia,Marshall,Tire Exchange,cecelia0@adventure-works.com,394-555-0168,29983,9984 Wellington Street,Ottawa,Canada,K4B 1S2
+Alexander,Berger,Odometers and Accessories Company,alexander0@adventure-works.com,519-555-0151,29557,"253711 Mayfield Place, Unit 150",Richmond,Canada,V6B 3P7
+Janaina Barreiro Gambaro,Bueno,Courteous Bicycle Specialists,janainabarreirogambaro0@adventure-works.com,476-555-0184,29603,995 Crescent,Richmond Hill,Canada,L4E 3M5
+Ronald,Heymsfield,Superior Hardware Distributors,ronald1@adventure-works.com,784-555-0120,29835,250775 SW Hillsdale Hwy,Beaverton,United States,97005
+Mike,Taylor,Plastic Parts Company,mike6@adventure-works.com,204-555-0189,30058,750 Philip Street,Waterloo,Canada,N2V
+Willie,Brooks,Nonskid Tire Company,willie0@adventure-works.com,525-555-0174,29588,Holiday Village Mall,Great Falls,United States,59401
+James,Haugh,Family Cycle Store,james8@adventure-works.com,763-555-0120,29822,"660 Saint-Jacques, Bureau 400",Montreal,Canada,H1Y 2H8
+Sharon,Looney,Fitness Hotel,sharon2@adventure-works.com,377-555-0132,29962,74400 France Avenue South,Edina,United States,55436
+Sunil,Uppal,Swift Cycles,sunil0@adventure-works.com,184-555-0187,30095,25500 Old Spanish Trail,Houston,United States,77003
+Bronson,Jacobs,Retail Discount Store,bronson0@adventure-works.com,697-555-0131,29870,2510 Crew Court,Montreal,Canada,H1Y 2H8
+Tomas,Manzanares,Authentic Sales and Service,tomas0@adventure-works.com,1 (11) 500 555-0178,29980,"99 Dean Street, Soho",London,United Kingdom,W1V 5RN
+Brenda,Diaz,Downtown Hotel,brenda2@adventure-works.com,147-555-0192,29710,2560 E. Newlands Dr,Fernley,United States,89408
+Stephen,Jiang,Bikes for Kids and Adults,stephen3@adventure-works.com,910-555-0116,29879,9900 Ronson Drive,Etobicoke,Canada,M9W 3P3
+John,Berger,Scratch-Resistant Finishes Company,john10@adventure-works.com,156-555-0111,29558,5700 Explorer Drive,Mississauga,Canada,L4W 5J3
+Gail,Erickson,Sleek Bikes ,gail1@adventure-works.com,834-555-0132,29738,44025 W. Empire,Denby,United States,57716
+Kirk,King,Up-To-Date Sports,kirk2@adventure-works.com,979-555-0163,29918,2521 McPherson Street,Markham,Canada,L3S 3K2
+Vanessa,Tench,Eighth Bike Store,vanessa0@adventure-works.com,785-555-0163,30063,2500 N Serene Blvd,El Segundo,United States,90245
+Nieves,Vargas,Exhilarating Cycles,nieves0@adventure-works.com,371-555-0184,30109,Kensington Valley Shops,Howell,United States,48843
+Robert,Vessa,Totes & Baskets Company,robert13@adventure-works.com,560-555-0171,30117,72540 Blanco Rd.,San Antonio,United States,78204
+Alice,Clark,Local Hardware Factory,alice1@adventure-works.com,221-555-0141,29663,42500 W 76th St,Chicago,United States,60610
+Tom,Johnston,Brightwork Company,tom1@adventure-works.com,883-555-0177,29521,Belz Factory Outlet,Las Vegas,United States,89106
+Jill,Christie,Fleet Bikes,jill1@adventure-works.com,927-555-0198,29662,54254 Pacific Ave.,Stockton,United States,95202
+John,Arthur,The Gear Store,john6@adventure-works.com,149-555-0113,29523,2345 North Freeway,Houston,United States,77003
+Suzana De Abreu,Canuto,Petroleum Products Distributors,suzanadeabreu0@adventure-works.com,990-555-0141,29625,20225 Lansing Ave,Montreal,Canada,H1Y 2H7
+George,Li,Security Racks and Locks Wholesalers,george3@adventure-works.com,699-555-0183,29949,910 Main Street.,Sparks,United States,89431
+Carlton,Carlisle,Camping and Sports Store,carlton0@adventure-works.com,193-555-0116,29629,400-25155 West Pender St,Vancouver,Canada,V7L 4J4
+Diane,Glimp,The Showroom,diane3@adventure-works.com,898-555-0137,29785,4400 March Road,Kanata,Canada,K2L 1H5
+Irene,Hernandez,Operational Manufacturing,irene0@adventure-works.com,790-555-0197,29831,"25730, boul. St-Régis",Dorval,Canada,H9P 1H1
+Scott,Konersmann,Specialty Sports Store,scott6@adventure-works.com,556-555-0192,29920,52500 Liberty Way,Fort Worth,United States,76102
+Ben,Miller,Low Price Cycles,ben1@adventure-works.com,207-555-0167,30021,Suite 500 995 W. 11th Avenue,Mississauga,Canada,L5A 1H6
+Jean,Handley,Central Discount Store,jean1@adventure-works.com,582-555-0113,29810,259826 Russell Rd. South,Kent,United States,98031
+Keith,Harris,Progressive Sports,keith0@adventure-works.com,170-555-0127,29816,3207 S Grady Way,Renton,United States,98055
+Keith,Harris,Progressive Sports,keith0@adventure-works.com,170-555-0127,29816,7943 Walnut Ave,Renton,United States,98055
+Imtiaz,Khan,District Mall,imtiaz0@adventure-works.com,249-555-0179,29906,25095 W. Florissant,Ferguson,United States,63135
+Christopher,Bright,Parcel Express Delivery Service,christopher2@adventure-works.com,162-555-0166,29585,Washington Square,Portland,United States,97205
+Douglas,Baldwin,Small Cycle Store,douglas1@adventure-works.com,583-555-0130,29533,Horizon Outlet Center,Holland,United States,49423
+Orlando,Gee,A Bike Store,orlando0@adventure-works.com,245-555-0173,29773,2251 Elliot Avenue,Seattle,United States,98104
+Clarence,Tatman,Sparkling Paint and Finishes,clarence0@adventure-works.com,787-555-0128,30056,San Diego Factory,San Ysidro,United States,92173
+Matthew,Cavallari,Outstanding Cycles,matthew1@adventure-works.com,695-555-0161,29643,North 93270 Newport Highway,Spokane,United States,99202
+Janice,Hows,Area Sheet Metal Supply,janice1@adventure-works.com,1 (11) 500 555-0119,29857,399 Clearing Green,London,United Kingdom,EC1R 0DU
+Sandra,Maynard,Bike Dealers Association,sandra4@adventure-works.com,993-555-0179,29992,9952 E. Lohman Ave.,Las Cruces,United States,88001
+Neva,Mitchell,Riding Associates,neva0@adventure-works.com,992-555-0134,30024,2528 Meridian E,Puyallup,United States,98371
+Donald,Thompson,Trendy Department Stores,donald1@adventure-works.com,273-555-0111,30069,25472 Marlay Ave,Fontana,United States,92335
+Anton,Kirilov,Field Trip Store,anton0@adventure-works.com,608-555-0162,29913,2575 Rocky Mountain Ave.,Loveland,United States,80537
+Erin,Hagens,Distant Inn,erin1@adventure-works.com,244-555-0127,29805,25001 Montague Expressway,Milpitas,United States,95035
+Elsie,Lewin,Town Industries,elsie0@adventure-works.com,803-555-0116,29948,P.O. Box 6256916,Dallas,United States,75201
+Stefano,Stefani,Cycling Goods,stefano0@adventure-works.com,1 (11) 500 555-0115,30030,997b Tradescant Road,London,United Kingdom,SW8 1XD
+Joan,Campbell,Two-Wheeled Transit Company,joan0@adventure-works.com,700-555-0155,29620,P.O. Box 44000,Winnipeg,Canada,R3
+Christie,Trujillo,A Typical Bike Shop,christie0@adventure-works.com,686-555-0180,30090,"One Dancing, Rr No. 25",Round Rock,United States,78664
+Jane,Greer,Metro Manufacturing,jane2@adventure-works.com,737-555-0163,29797,2550 Signet Drive,Weston,Canada,M9V 4W3
+Shane,Kim,Twelfth Bike Store,shane2@adventure-works.com,155-555-0149,29910,No. 25400 10665 Jasper Avenue,Edmonton,Canada,T5
+Alice,Steiner,Maintenance and Repair for Bicycles,alice4@adventure-works.com,355-555-0180,30035,Lone Star Factory,La Marque,United States,77568
+Bev,Desalvo,Successful Sales Company,bev0@adventure-works.com,143-555-0113,29709,7009 Sw Hall Blvd.,Tigard,United States,97223
+Gerald,Drury,Utilitarian Sporting Goods,gerald0@adventure-works.com,169-555-0178,29720,4635 S. Harrison Blvd.,Ogden,United States,84401
+Brian,Johnson,Extras Sporting Goods,brian6@adventure-works.com,320-555-0134,29884,625 W Jackson Blvd. Unit 2502,Chicago,United States,60610
+Jimmy,Bischoff,World Bike Discount Store,jimmy1@adventure-works.com,992-555-0111,29565,3065 Santa Margarita Parkway,Trabuco Canyon,United States,92679
+Geri,Farrell,Safe Toys,geri0@adventure-works.com,329-555-0183,29748,49925 Crestview Drive N.E.,Rio Rancho,United States,87124
+Elizabeth,Sullivan,Extraordinary Bike Works,elizabeth4@adventure-works.com,306-555-0112,30046,Town East Center,Mesquite,United States,75149
+Michelle,Alexander,Imported and Domestic Cycles,michelle0@adventure-works.com,115-555-0175,29505,22589 West Craig Road,North Las Vegas,United States,89030
+Thomas,Michaels,Seats and Saddles Company,thomas2@adventure-works.com,162-555-0174,30016,"5th Floor, 79 Place D'armes",Kingston,Canada,7L
+Michael John,Troyer,Thrifty Parts and Sales,michaeljohn0@adventure-works.com,308-555-0175,30089,Oxnard Outlet,Oxnard,United States,93030
+Kendra,Thompson,Vintage Sport Boutique,kendra0@adventure-works.com,464-555-0188,30070,22571 South 2500 East,Idaho Falls,United States,83402
+Marlin,Coriell,Grand Sport Boutique,marlin0@adventure-works.com,941-555-0155,29684,99800 Tittabawasee Rd.,Saginaw,United States,48601
+Bart,Duncan,Stock Parts and Supplies,bart0@adventure-works.com,539-555-0121,29727,99295 S.e. Tualatin Valley_hwy.,Hillsboro,United States,97123
+Eric,Jacobsen,Vale Riding Supplies,eric5@adventure-works.com,703-555-0120,29871,Topanga Plaza,Canoga Park,United States,91303
+Yuping,Tian,Tenth Bike Store,yuping0@adventure-works.com,744-555-0123,30074,Depot 80,Sillery,Canada,G1T
+Shaun,Beasley,Finer Cycle Shop,shaun0@adventure-works.com,396-555-0187,29544,2500-622 5th Ave Sw,Calgary,Canada,T2P 2G8
+Ajay,Manchepalli,Shipping Specialists,ajay0@adventure-works.com,1 (11) 500 555-0174,29978,"25 Hartfield Road, Wimbledon",London,United Kingdom,SW19 3RU
+Wayne,Banack,Grand Bicycle Stores,wayne0@adventure-works.com,640-555-0189,29535,48255 I-10 E. @ Eastpoint Blvd.,Baytown,United States,77520
+Brigid,Cavendish,Vigorous Sports Store,brigid0@adventure-works.com,1 (11) 500 555-0178,29644,Banbury,Oxon,United Kingdom,OX16 8RS
+Jodan,Jacobson,A Great Bicycle Company,jodan0@adventure-works.com,652-555-0189,29872,6030 Robinson Road,Jefferson City,United States,65101
+Paul,Fulton,Blue Bicycle Company,paul3@adventure-works.com,492-555-0146,29765,Horizon Outlet Center,Monroe,United States,98272
+Stephen,Ayers,Work and Play Association,stephen1@adventure-works.com,818-555-0171,29528,2533 Eureka Rd.,Southgate,United States,48195
+Roger,Van Houten,Sports Store,roger2@adventure-works.com,1 (11) 500 555-0110,30102,"Internet House, 3399 Science Park",Cambridge,United Kingdom,CB4 4BZ
+Josh,Barnhill,Gasless Cycle Shop,josh0@adventure-works.com,584-555-0192,29539,25 First Canadian Place,Vancouver,Canada,M4B 1V5
+Frank,Mart¡nez,Rally Master Company Inc,frank5@adventure-works.com,171-555-0147,29987,870 N. 54th Ave.,Chandler,United States,85225
+Chris,Ashton,Immense Manufacturing Company,chris3@adventure-works.com,556-555-0145,29524,70 N.W. Plaza,Saint Ann,United States,63074
+Brian,Groth,Latest Accessories Sales,brian5@adventure-works.com,461-555-0118,29800,Gateway,Portland,United States,97205
+Pamala,Kotc,Closest Bicycle Store,pamala0@adventure-works.com,1 (11) 500 555-0173,29922,"Garamonde Drive, Wymbush",Milton Keynes,United Kingdom,MK8 8ZD
+Linda,Mitchell,Essential Bike Works,linda9@adventure-works.com,1 (11) 500 555-0182,30025,"New Millhouse, 2583 Milton Park",Abingdon,United Kingdom,OX14 4SE
+Maxwell,Amland,Serious Cycles,maxwell0@adventure-works.com,614-555-0134,29515,Suite 99320 255 - 510th Avenue S.W.,Calgary,Canada,T2P 2G8
+Eric,Lang,Kickstands and Accessories Company,eric6@adventure-works.com,932-555-0163,29931,25300 Biddle Road,Medford,United States,97504
+Sairaj,Uddin,Quantity Discounts,sairaj1@adventure-works.com,767-555-0193,30094,Natomas Marketplace,Sacramento,United States,95814
+Jay,Adams,Valley Bicycle Specialists,jay1@adventure-works.com,158-555-0142,29492,Blue Ridge Mall,Kansas City,United States,64106
+Jo,Brown,Metro Bike Works,jo2@adventure-works.com,689-555-0130,29590,250000 Eight Mile Road,Detroit,United States,48226
+Richard,Bready,Latest Sports Equipment,richard1@adventure-works.com,340-555-0131,29580,4251 First Avenue,Seattle,United States,98104
+Henry,Campen,Metro Cycle Shop,henry0@adventure-works.com,635-555-0126,29622,2507 Pacific Ave S,Tacoma,United States,98403
+Joe,Kim,Mail Market,joe1@adventure-works.com,1 (11) 500 555-0144,29908,308-3250 Casting Road,York,United Kingdom,Y024 1GF
+Johnny,Caprio,Bikes and Motorbikes,johnny0@adventure-works.com,112-555-0191,29627,22580 Free Street,Vancouver,Canada,M4B 1V7
+Nicky,Chesnut,Full-Service Bike Store,nicky0@adventure-works.com,264-555-0164,29655,9920 North Telegraph Rd.,Pontiac,United States,48342
+Danielle,Johnson,Home Town Bike Store,danielle1@adventure-works.com,356-555-0190,29881,955 Green Valley Crescent,Ottawa,Canada,K4B 1S1
+Brenda,Heaney,Superb Sales and Repair,brenda3@adventure-works.com,393-555-0167,29824,990th Floor 700 De La GauchetiSre Ou,Montreal,Canada,H1Y 2H3
+Steve,Masters,Professional Cyclists,steve2@adventure-works.com,154-555-0115,29988,2545 King Street West,Vancouver,Canada,M4B 1V7
+Jon,Grande,Riding Cycles,jon1@adventure-works.com,1 (11) 500 555-0114,29796,Galashiels,Liverpool,United Kingdom,L4 4HB
+Glenn,Track,Active Life Toys,glenn0@adventure-works.com,907-555-0170,30083,55 Standish Court,Mississauga,Canada,L5B 3V4
+Kara,Vanderlinden,Mercantile Outlet,kara0@adventure-works.com,680-555-0160,30108,2520 Flanders Road,Vancouver,Canada,M4B 1V4
+Patricia,Vasquez,Mail-Order Outlet,patricia2@adventure-works.com,490-555-0132,30112,409 S. Main Ste. 25,Ellensburg,United States,98926
+Luis,Bonifaz,Economy Bikes Company,luis0@adventure-works.com,688-555-0113,29573,72502 Eastern Ave.,Bell Gardens,United States,90201
+Melissa,Marple,Discount Tours,melissa0@adventure-works.com,685-555-0117,29982,603 Gellert Blvd,Daly City,United States,94015
+Helen,Meyer,Alpine Ski House,helen2@adventure-works.com,519-555-0112,30012,7505 Laguna Boulevard,Elk Grove,United States,95624
+Brian,Goldstein,Primary Bike Distributors,brian4@adventure-works.com,495-555-0161,29789,965 De La Gauchetiere West,Montreal,Canada,H1Y 2H8
+Bob,Hodges,All Seasons Sports Supply,bob2@adventure-works.com,129-555-0120,29850,Ohms Road,Houston,United States,77003
+Carolyn,Farino,The Bike Shop,carolyn0@adventure-works.com,957-555-0125,29747,3250 South Meridian,Puyallup,United States,98371
+Bryan,Hamilton,Cross-Country Riding Supplies,bryan2@adventure-works.com,344-555-0144,29807,Station E,Chalk Riber,Canada,K0J 1J0
+Kelly,Focht,Quick Delivery Service,kelly0@adventure-works.com,272-555-0123,29755,5990 Avebury Road,Mississauga,Canada,L5B 3V4
+Vance,Johns,Leisure Activities,vance0@adventure-works.com,103-555-0151,29876,65 Gamelin Street,Hull,Canada,8Y
+Jolie,Lenehan,Exhibition Showroom,jolie0@adventure-works.com,1 (11) 500 555-0126,29941,"Garamonde Drive, Wymbush",Milton Keynes,United Kingdom,MK8 8ZD
+Dylan,Miller,Metropolitan Manufacturing,dylan1@adventure-works.com,140-555-0192,30022,Parkway Plaza,El Cajon,United States,92020
+Amy,Alberts,Valley Toy Store,amy1@adventure-works.com,727-555-0115,29499,252851 Rowan Place,Richmond,Canada,V6B 3P7
+Donald,Blanton,Coalition Bike Company,donald0@adventure-works.com,357-555-0161,29568,Corporate Office,El Segundo,United States,90245
+Douglas,Groncki,Locks Company,douglas2@adventure-works.com,385-555-0140,29799,70259 West Sunnyview Ave,Visalia,United States,93291
+Katherine,Harding,Sharp Bikes,katherine0@adventure-works.com,926-555-0159,29813,52560 Free Street,Vancouver,Canada,M4B 1V7
+Matthew,Miller,Tachometers and Accessories,matthew5@adventure-works.com,1 (11) 500 555-0176,30019,Wymbush,Milton Keynes,United Kingdom,MK8 8DF
+Judy,Thames,Demand Distributors,judy3@adventure-works.com,799-555-0118,30064,25102 Springwater,Wenatchee,United States,98801
+Jackie,Blackwell,Commuter Bicycle Store,jackie0@adventure-works.com,972-555-0163,29567,2575 Bloor Street East,Vancouver,Canada,M4B 1V6
+Cornelius,Brandon,Initial Bike Company,cornelius0@adventure-works.com,229-555-0114,29579,789 West Alameda,Westminster,United States,80030
+Walter,Brian,Futuristic Bikes,walter0@adventure-works.com,163-555-0155,29584,25136 Jefferson Blvd.,Culver City,United States,90232
+Mari,Caldwell,Metro Metals Co.,mari0@adventure-works.com,1 (11) 500 555-0118,29615,2524 Barlby Road,London,United Kingdom,W10 6BL
+Jeffrey,Kurtz,Many Bikes Store,jeffrey3@adventure-works.com,452-555-0179,29929,Receiving,Fullerton,United States,92831
+Joseph,Lique,Front Sporting Goods,joseph2@adventure-works.com,119-555-0195,29953,257700 Ne 76th Street,Redmond,United States,98052
+Robin,McGuigan,"Health Spa, Limited",robin0@adventure-works.com,431-555-0153,29994,2500 University Avenue,Vancouver,Canada,M4B 1V5
+Laura,Steele,Professional Containers and Packaging Co.,laura3@adventure-works.com,741-555-0173,30028,253731 West Bell Road,Surprise,United States,85374
+Shanay,Steelman,One Bike Company,shanay0@adventure-works.com,797-555-0118,30029,5 place Ville-Marie,Montreal,Canada,H1Y 2H7
+Catherine,Abel,Professional Sales and Service,catherine0@adventure-works.com,747-555-0171,29485,57251 Serene Blvd,Van Nuys,United States,91411
+Linda,Ecoffey,Future Bikes,linda5@adventure-works.com,674-555-0188,29730,"67255 - 8th Street N.E., Suite 350",Calgary,Canada,T2P 2G8
+Jauna,Elson,Original Bicycle Supply Company,jauna0@adventure-works.com,185-555-0190,29734,2573 Dufferin Street,Vancouver,Canada,M4B 1V5
+Lori,Kane,General Supplies,lori2@adventure-works.com,765-555-0141,29895,9693 Louis H Lafontaine,Ville De'anjou,Canada,J1G 2R3
+Mary,Kesslep,Commerce Bicycle Specialists,mary8@adventure-works.com,1 (11) 500 555-0146,29904,Wharfdale Road,Berkshire,United Kingdom,RG11 5TP
+Wanda,Vernon,Technical Parts Manufacturing,wanda0@adventure-works.com,433-555-0168,30116,Ontario Mills,Ontario,United States,91764
+Matthew,Hink,Running and Cycling Gear,matthew3@adventure-works.com,146-555-0176,29843,No. 60 Bellis Fair Parkway,Bellingham,United States,98225
+Robert,Brown,Best o' Bikes,robert5@adventure-works.com,575-555-0189,29591,250880 Baur Blvd,Saint Louis,United States,63103
+David,Jaffe,Exceptional Cycle Services,david17@adventure-works.com,1 (11) 500 555-0140,29874,Wade Road,Basingstoke Hants,United Kingdom,RG24 8PL
+Sandra,Kitt,Non-Slip Pedal Company,sandra2@adventure-works.com,303-555-0117,29892,258 King Street East,Vancouver,Canada,M4B 1V7
+Linda,Leste,National Manufacturing,linda7@adventure-works.com,493-555-0134,29946,630 University Avenue,Vancouver,Canada,M4B 1V7
+Susan,French,General Bike Corporation,susan3@adventure-works.com,994-555-0194,29761,69251 Creditview Road,Mississauga,Canada,L5B 3V4
+Jessie,Valerio,Wire Baskets and Parts,jessie0@adventure-works.com,103-555-0179,30100,Mall Of Orange,Orange,United States,92867
+Mary,Browning,Client Discount Store,mary5@adventure-works.com,658-555-0146,29593,Noah Lane,Chicago,United States,60610
+Eric,Brumfield,Requisite Part Supply,eric3@adventure-works.com,644-555-0114,29596,600 Slater Street,Ottawa,Canada,K4B 1S2
+Jane,Carmichael,Rural Department Store,jane0@adventure-works.com,716-555-0167,29631,5967 W Las Positas Blvd,Pleasanton,United States,94566
+Guy,Gilbert,The Bicycle Accessories Company,guy0@adventure-works.com,583-555-0198,29781,Vista Marketplace,Alhambra,United States,91801
+Katherine,Swan,Top Bike Market,katherine1@adventure-works.com,421-555-0192,30053,975 Princess Street,Kingston,Canada,7L
+Chad,Tedford,Big Cycle Mall,chad1@adventure-works.com,588-555-0128,30061,9500b E. Central Texas Expressway,Killeen,United States,76541
+Diane,Tibbott,Fun Times Club,diane5@adventure-works.com,847-555-0184,30076,8525 South Parker Road,Parker,United States,80138
+Leo,Giakoumakis,Number One Bike Co.,leo0@adventure-works.com,1 (11) 500 555-0169,29778,"Elmhurst Road, Goring",Reading,United Kingdom,RG7 5H7
+Ruth,Suffin,Bike Experts,ruth2@adventure-works.com,924-555-0195,30045,Lancaster Mall,Salem,United States,97301
+David,Lawrence,Gear-Shift Bikes Limited,david19@adventure-works.com,653-555-0159,29934,2512-4th Ave Sw,Calgary,Canada,T2P 2G8
+George,Huckaby,Synthetic Materials Manufacturing,george1@adventure-works.com,851-555-0127,29858,3390 South 23rd St.,Tacoma,United States,98403
+Karren,Burkhardt,Fifth Bike Store,karren0@adventure-works.com,652-555-0132,29606,2502 Evergreen Ste E,Everett,United States,98201
+Shannon,Elliott,Regional Manufacturing,shannon0@adventure-works.com,425-555-0158,29733,Factory Stores/tucson,Tucson,United States,85701
+Peter,Kurniawan,Largest Bike Store,peter4@adventure-works.com,436-555-0160,29930,63 W Monroe,Chicago,United States,60610
+Janet,Gilliat,Active Systems,janet2@adventure-works.com,521-555-0183,29782,9995 West Central Entrance,Duluth,United States,55802
+Margaret,Smith,Bicycle Accessories and Kits,margaret0@adventure-works.com,959-555-0151,29490,Lewiston Mall,Lewiston,United States,83501
+Della,Demott Jr,Rewarding Activities Company,della0@adventure-works.com,752-555-0185,29705,25575 The Queensway,Etobicoke,Canada,M9W 3P3
+Shirley,Bruner,Commendable Bikes,shirley0@adventure-works.com,383-555-0155,29599,4781 Highway 95,Sandpoint,United States,83864
+Barbara,German,Cycles Wholesaler & Mfg.,barbara4@adventure-works.com,1 (11) 500 555-0181,29776,"Science Park South, Birchwood",Warrington,United Kingdom,WA3 7BH
+Derek,Graham,Wholesale Parts,derek0@adventure-works.com,674-555-0187,29794,655-4th Ave S.W.,Calgary,Canada,T2P 2G8
+Richard,Byham,Channel Outlet,richard2@adventure-works.com,1 (11) 500 555-0138,29612,Knaves Beech Ind.,High Wycombe,United Kingdom,HP10 9QY
+Thierry,D'Hers,Citywide Service and Repair,thierry1@adventure-works.com,680-555-0192,29692,Box 99354 300 Union Street,Saint John,Canada,E2P 1E3
+Dora,Verdad,Retreat Inn,dora0@adventure-works.com,155-555-0140,30115,Suite 2502 410 Albert Street,Waterloo,Canada,N2V
+Gytis,Barzdukas,Transportation Options,gytis0@adventure-works.com,257-555-0119,29541,25900-700-9th Ave S.W.,Calgary,Canada,T2P 2G8
+Michael,Brundage,Mechanical Products Ltd.,michael13@adventure-works.com,128-555-0148,29598,22555 Paseo De Las Americas,San Diego,United States,92102
+Eugene,Kogan,Mountain Bike Center,eugene2@adventure-works.com,136-555-0134,29919,6756 Mowry,Newark,United States,94560
+Jane,McCarty,Bicycle Merchandise Warehouse,jane3@adventure-works.com,529-555-0195,29998,409 Santa Monica Blvd.,Santa Monica,United States,90401
+Alan,Steiner,Cycle Clearance,alan4@adventure-works.com,792-555-0194,30031,2255 254th Avenue Se,Albany,United States,97321
+Robert,Lyon,Reliable Retail Center,robert9@adventure-works.com,666-555-0143,29971,609 Evans Avenue,Vancouver,Canada,M4B 1V4
+Scott,Colvin,Westside Cycle Store,scott1@adventure-works.com,119-555-0144,29674,25550 Executive Dr,Elgin,United States,60120
+Yvonne,McKay,Practical Bike Supply Company,yvonne1@adventure-works.com,623-555-0144,30003,Horizon Outlet,Woodbury,United States,55125
+Ranjit,Varkey Chudukatil,Great Bicycle Supply,ranjit1@adventure-works.com,810-555-0160,30111,455 256th St.,Moline,United States,61265
+Ann,Beebe,First-Rate Outlet,ann0@adventure-works.com,277-555-0169,29548,25537 Hillside Avenue,Victoria,Canada,V8V
+John,Brooks,Prosperous Tours,john12@adventure-works.com,1 (11) 500 555-0179,29587,99-3 Forest Works,London,United Kingdom,E17 6JF
+Robert,Lyeba,Tandem Sales and Service,robert8@adventure-works.com,631-555-0155,29969,63 Free St.,Vancouver,Canada,M4B 1V4
+Robert,Avalos,Workout Emporium,robert2@adventure-works.com,665-555-0198,29527,700 Bureau Road,Montreal,Canada,H1Y 2H7
+Delia,Toone,Wingtip Toys,delia0@adventure-works.com,328-555-0192,30080,755 Columbia Ctr Blvd,Kennewick,United States,99337
+François,Ferrier,Great Bikes ,françois1@adventure-works.com,571-555-0128,29497,Eastridge Mall,Casper,United States,82601
+Margaret,Krupka,Outdoor Sports Supply,margaret1@adventure-works.com,107-555-0132,29925,Great Northwestern,North Bend,United States,98045
+Nancy,McPhearson,Variety Cycling,nancy3@adventure-works.com,1 (11) 500 555-0195,30005,46-44 Albemarle Street,London,United Kingdom,W1X3SE
+Kim,Abercrombie,Riders Company,kim2@adventure-works.com,334-555-0137,29486,Tanger Factory,Branch,United States,55056
+Pat,Chambers,General Cycle Storehouse,pat1@adventure-works.com,127-555-0124,29649,"30025 Wayburne Drive, Suite 275",Burnaby,Canada,V5G 4W1
+Darren,Gehring,Journey Sporting Goods,darren0@adventure-works.com,417-555-0182,29774,509 Nafta Boulevard,Laredo,United States,78040
+Mitch,Kennedy,Reasonable Bicycle Sales,mitch0@adventure-works.com,996-555-0192,29924,"C/O Starpak, Inc.",Greeley,United States,80631
+Mark,Lee,Racing Partners,mark5@adventure-works.com,371-555-0112,29939,2512-410th Avenue S.W.,Calgary,Canada,T2P 2G8
+Ann,Hass,The Accessories Store,ann2@adventure-works.com,713-555-0168,29819,Medford Outlet Center,Medford,United States,55049
+Robert,Ahlering,Fun Toys and Bikes,robert1@adventure-works.com,678-555-0175,29496,6500 East Grant Road,Tucson,United States,85701
+Christopher,Beck,Bulk Discount Store,christopher1@adventure-works.com,1 (11) 500 555-0132,29546,"93-2501, Blackfriars Road,",London,United Kingdom,SE1 8HL
+David,Liu,Catalog Store,david20@adventure-works.com,440-555-0132,29955,855 East Main Avenue,Zeeland,United States,49464
+Hattie,Haemon,Greater Bike Store,hattie0@adventure-works.com,141-555-0172,29803,55 Lakeshore Blvd East,Vancouver,Canada,M4B 1V6
+Megan,Davis,Rugged Bikes,megan1@adventure-works.com,839-555-0198,29695,48995 Evergreen Wy.,Everett,United States,98201
+Andrew,Cencini,Sports Merchandise,andrew2@adventure-works.com,644-555-0111,29645,558 S 6th St,Klamath Falls,United States,97601
+Joshua,Huff,Rural Sales and Service,joshua0@adventure-works.com,190-555-0186,29859,Management Mall,San Antonio,United States,78204
+Beth,Inghram,General Industries,beth0@adventure-works.com,718-555-0152,29864,9259 - 1110th Avenue Sw,Calgary,Canada,T2P 2G8
+Andrew,Kobylinski,Finer Parts Shop,andrew5@adventure-works.com,129-555-0185,29915,2526a Tri-Lake Blvd Ne,Kirkland,United States,98033
+Phyllis,Tuffield,Fasteners & Bolts Outlet,phyllis3@adventure-works.com,277-555-0182,30093,9960 King Street E.,Vancouver,Canada,M4B 1V5
+Andrea,Thomsen,West Side Mart,andrea1@adventure-works.com,1 (11) 500 555-0120,30072,251 The Metro Center,Wokingham,United Kingdom,RG41 1QW
+Ramona,Antrim,Novelty Bikes,ramona0@adventure-works.com,327-555-0148,29517,998 Forest Road,Saginaw,United States,48601
+Mark,Erickson,Retail Sporting Equipment,mark2@adventure-works.com,962-555-0112,29739,Factory Stores Of America,Mesa,United States,85201
+Robert,Kelly,Beneficial Exercises and Activities,robert7@adventure-works.com,510-555-0123,29902,6425 Nw Loop 410,San Antonio,United States,78204
+Martha,Espinoza,Price-Cutter Discount Bikes,martha0@adventure-works.com,753-555-0179,29740,6700 Boul Taschereau,Brossard,Canada,J4Z 1C5
+Dominic,Gash,Associated Bikes,dominic0@adventure-works.com,192-555-0173,29771,5420 West 22500 South,Salt Lake City,United States,84101
+Lucio,Iallo,Highway Bike Shop,lucio0@adventure-works.com,199-555-0135,29865,Simi @ The Plaza,Simi Valley,United States,93065
+James,Bailey,Road-Way Mart,james3@adventure-works.com,234-555-0112,29532,Southgate Mall,Missoula,United States,59801
+Bob,Gage,General Riding Supplies,bob1@adventure-works.com,962-555-0175,29766,"43251 Viking Way, Unit 130",Richmond,Canada,V6B 3P7
+Ruby Sue,Styles,Major Cycling,rubysue0@adventure-works.com,512-555-0122,30042,46990 Viking Way,Richmond,Canada,V6B 3P7
+Jack,Creasey,Distinctive Store,jack2@adventure-works.com,539-555-0182,29686,Factory Merchants,Barstow,United States,92311
+Barry,Johnson,Sample Bike Store,barry1@adventure-works.com,858-555-0140,29883,2000 300th Street,Denver,United States,80203
+Barry,Johnson,Sample Bike Store,barry1@adventure-works.com,858-555-0140,29883,2530 South Colorado Blvd.,Denver,United States,80203
+Donna,Carreras,Advanced Bike Components,donna0@adventure-works.com,279-555-0130,29637,12345 Sterling Avenue,Irving,United States,75061
+Dorothy,Contreras,Sixth Bike Store,dorothy0@adventure-works.com,428-555-0176,29680,Suite 25800 3401 - 10810th Avenue,Surrey,Canada,V3T 4W3
+Alvaro,De Matos Miranda Filho,Principal Bike Company,alvaro0@adventure-works.com,551-555-0155,29696,Mountain Square,Upland,United States,91786
+Helge,Hoeing,Little Bicycle Supply Shop,helge0@adventure-works.com,850-555-0198,29848,Cedar Creek Stores,Mosinee,United States,54455
+Paul,Alcorn,Major Sport Suppliers,paul2@adventure-works.com,331-555-0162,29502,White Mountain Mall,Rock Springs,United States,82901
+Ryan,Calafato,Retail Mall,ryan1@adventure-works.com,726-555-0155,29614,254480 River Rd,Richmond,Canada,V6B 3P7
+Raul,Casts,Westside Plaza,raul0@adventure-works.com,362-555-0162,29641,99040 California Avenue,Sand City,United States,93955
+Lee,Chapla,Good Bike Shop,lee0@adventure-works.com,223-555-0184,29651,99433 S. Greenbay Rd.,Racine,United States,53182
+Forrest,Chandler,Fitness Cycling,forrest0@adventure-works.com,448-555-0179,29650,The Quad @ WestView,Whittier,United States,90605
+Eva,Corets,First Department Stores,eva0@adventure-works.com,542-555-0164,29683,2540 Dell Range Blvd,Cheyenne,United States,82001
+Rose,Vandenouer,Extended Tours,rose1@adventure-works.com,1 (11) 500 555-0140,30104,"7 Garden House Cloisters, 8 Batters",London,United Kingdom,SW8 4BG
+Jean,Holloway,Leisure Clearing House,jean2@adventure-works.com,1 (11) 500 555-0181,29851,Unit 99a Battery Retail Pk,Birmingham,United Kingdom,B29 6SL
+Sandeep,Katyal,Capable Sales and Service,sandeep2@adventure-works.com,928-555-0117,29898,765 Delridge Way Sw,Seattle,United States,98104
+Erik,Ismert,Roving Sports,erik0@adventure-works.com,116-555-0163,29867,4927 S Meridian Ave Ste D,Puyallup,United States,98371
+Jim,Stewart,Famous Bike Shop,jim5@adventure-works.com,226-555-0110,30037,999 West Georgia St.,Vancouver,Canada,V5T 1Y9
+John,Ford,Social Activities Club,john19@adventure-works.com,596-555-0153,29764,23025 S.W. Military Rd.,San Antonio,United States,78204
+Jinghao,Liu,Chic Department Stores,jinghao1@adventure-works.com,928-555-0116,29956,90025 Sterling St,Irving,United States,75061
+Gary,Vargas,Exercise Center,gary6@adventure-works.com,112-555-0176,30110,Stevens Creek Shopping Center,San Jose,United States,95112
+John,Beaver,Center Cycle Shop,john8@adventure-works.com,521-555-0195,29545,99300 223rd Southeast,Bothell,United States,98011
+John,Beaver,Center Cycle Shop,john8@adventure-works.com,521-555-0195,29545,1318 Lasalle Street,Bothell,United States,98011
+Wathalee,Steuber,Sellers of Cycles,wathalee0@adventure-works.com,517-555-0120,30034,700 Se Sunnyside Road,Clackamas,United States,97015
+Eli,Bowen,Bikes for Two,eli0@adventure-works.com,371-555-0143,29576,63 West Beaver Creek,Richmond Hill,Canada,L4E 3M5
+Megan,Burke,Professional Cycle Store,megan0@adventure-works.com,148-555-0149,29605,Arcadia Crossing,Phoenix,United States,85004
+Terry,Eminhizer,Action Bicycle Specialists,terry1@adventure-works.com,1 (11) 500 555-0176,29736,Warrington Ldc Unit 25/2,Woolston,United Kingdom,WA1 4SY
+Jon,Ganio,Unique Bikes,jon0@adventure-works.com,672-555-0112,29769,3900 S. 997th St.,Milwaukee,United States,53202
+Connie,Coffman,Discount Bicycle Specialists,connie0@adventure-works.com,426-555-0181,29668,25269 Wood Dale Rd.,Wood Dale,United States,60191
+Jennifer,Maxham,Exclusive Bicycle Mart,jennifer1@adventure-works.com,1 (11) 500 555-0175,29990,"Butterfield Hse, 7-251 Chapel St",Lancaster,United Kingdom,LA1 1LN
+Jane,Clayton,South Bike Company,jane1@adventure-works.com,206-555-0195,29666,Po Box 83270,Vancouver,Canada,V7L 4J4
+Conor,Cunningham,Fashionable Bikes and Accessories,conor0@adventure-works.com,115-555-0113,29690,Sports Store At Park City,Park City,United States,84098
+David,Johnson,Sure & Reliable Sporting Goods,david18@adventure-works.com,476-555-0139,29885,7990 Ocean Beach Hwy.,Longview,United States,98632
+Michael,Sullivan,Valley Bicycle Distributors,michael24@adventure-works.com,323-555-0113,30047,5867 Sunrise Boulevard,Citrus Heights,United States,95610
+Lester,Bowman,Metal Processing Company,lester0@adventure-works.com,844-555-0112,29577,770 Notre Datme Quest Bureau 800,Montreal,Canada,H1Y 2H7
+Dick,Dievendorff,Rampart Amusement Company,dick1@adventure-works.com,1 (11) 500 555-0193,29713,Bradford,W. York,United Kingdom,BD1 4SJ
+Christian,Kleinerman,Finish and Sealant Products,christian1@adventure-works.com,362-555-0177,29914,25150 El Camino Real,San Bruno,United States,94066
+Curtis,Howard,Economy Center,curtis0@adventure-works.com,555-555-0162,29855,"6th Floor, 25st Canadian Place",Vancouver,Canada,M4B 1V5
+Edna,Benson,Unsurpassed Bikes,edna0@adventure-works.com,789-555-0189,29553,Po Box 8035996,Dallas,United States,75201
+Kari,Hensien,General Department Stores,kari0@adventure-works.com,143-555-0129,29830,"253131 Lake Frasier Drive, Office No. 2",Calgary,Canada,T2P 2G8
+Kathleen,Garza,Rural Cycle Emporium,kathleen0@adventure-works.com,150-555-0127,29770,6388 Lake City Way,Burnaby,Canada,V5A 3A6
+Prashanth,Desai,Stationary Bikes and Stands,prashanth0@adventure-works.com,138-555-0156,29708,Sapp Road West,Round Rock,United States,78664
+Michael,Graff,Commercial Sporting Goods,michael16@adventure-works.com,132-555-0150,29793,9700 Sisk Road,Modesto,United States,95354
+John,Kelly,Sturdy Toys,john22@adventure-works.com,330-555-0116,29901,Pacific West Outlet,Gilroy,United States,95020
+Linda,Martin,Oils and Fluids Warehouse,linda8@adventure-works.com,1 (11) 500 555-0137,29985,"Park House-4th Floor, 2516 Park St.",London,United Kingdom,W1Y 3RA
+Elsa,Leavitt,Frugal Bike Shop,elsa0@adventure-works.com,482-555-0174,29935,2575 West 2700 South,Salt Lake City,United States,84101
+Ryan,Ihrig,Efficient Cycling,ryan4@adventure-works.com,809-555-0152,29863,"250333 Southport Road, S.W.",Calgary,Canada,T2P 2G8
+Abraham,Swearengin,Wheel Gallery,abraham0@adventure-works.com,926-555-0136,30052,9920 Bridgepointe Parkway,San Mateo,United States,94404
+Frances,Adams,Area Bike Accessories,frances0@adventure-works.com,991-555-0183,29489,6900 Sisk Road,Modesto,United States,95354
+Linda,Burnett,Travel Systems,linda4@adventure-works.com,121-555-0121,29569,2505 Gateway Drive,North Sioux City,United States,57049
+Roger,Harui,Brakes and Gears,roger0@adventure-works.com,774-555-0133,29818,9927 N. Main St.,Tooele,United States,84074
+Todd,Logan,Cycle Merchants,todd0@adventure-works.com,783-555-0110,29959,575 Rue St Amable,Quebec,Canada,G1R
+Kayla,Stotler,Major Sporting Goods,kayla0@adventure-works.com,315-555-0131,30040,9980 S Alma School Road,Chandler,United States,85225
+Barbara,Calone,Sheet Metal Manufacturing,barbara2@adventure-works.com,145-555-0152,29616,25306 Harvey Rd.,College Station,United States,77840
+Alexander,Deborde,Neighborhood Store,alexander1@adventure-works.com,394-555-0176,29699,6777 Kingsway,Burnaby,Canada,V5H 3Z7
+Rhoda,Finley,Our Sporting Goods Store,rhoda0@adventure-works.com,920-555-0191,29750,6030 Conroy Road,Ottawa,Canada,K4B 1S3
+Lucy,Harrington,Metropolitan Sports Supply,lucy0@adventure-works.com,828-555-0186,29815,482505 Warm Springs Blvd.,Fremont,United States,94536
+Sean,Jacobson,Systematic Sales,sean2@adventure-works.com,555-555-0162,29506,2551 East Warner Road,Gilbert,United States,85233
+Lindsey,Camacho,Thorough Parts and Repair Services,lindsey0@adventure-works.com,827-555-0143,29617,S Sound Ctr Suite 25300,Lacey,United States,98503
+Abigail,Gonzalez,Genial Bike Associates,abigail0@adventure-works.com,121-555-0139,29792,99450 Highway 59 North,Humble,United States,77338
+Jared,Bustamante,Alternative Vehicles,jared0@adventure-works.com,164-555-0147,29611,3307 Evergreen Blvd,Washougal,United States,98671
+Betty,Haines,Finer Mart,betty0@adventure-works.com,867-555-0114,29806,640 South 994th St. W.,Billings,United States,59101
+Andy,Carothers,Western Bike Supplies,andy1@adventure-works.com,944-555-0148,29636,566 S. Main,Cedar City,United States,84720
+William,Conner,Urban Sports Emporium,william1@adventure-works.com,383-555-0111,29677,2560 Bay Street,Vancouver,Canada,M4B 1V7
+Arlene,Huff,Tubeless Tire Company,arlene0@adventure-works.com,1 (11) 500 555-0146,29860,2574 Milton Park,Oxford,United Kingdom,OX14 4SE
+Virginia,Miller,All Cycle Shop,virginia0@adventure-works.com,918-555-0127,30018,8713 Yosemite Ct.,Bothell,United States,98011
+Virginia,Miller,All Cycle Shop,virginia0@adventure-works.com,918-555-0127,30018,25111 228th St Sw,Bothell,United States,98011
+Daniel,Thompson,Travel Sports,daniel2@adventure-works.com,247-555-0197,30071,755 Nw Grandstand,Issaquah,United States,98027
+Anita,Lucerne,Grand Industries,anita0@adventure-works.com,164-555-0118,29964,6333 Cote Vertu,Montreal,Canada,H1Y 2H7
+Victor,Kelley,Road Way Sales and Rental,victor0@adventure-works.com,112-555-0195,29900,2900 - 25055 Dunning Street,Vancouver,Canada,V7L 4J4
+Rosmarie,Carroll,Aerobic Exercise Company,rosmarie0@adventure-works.com,244-555-0112,29638,39933 Mission Oaks Blvd,Camarillo,United States,93010
+Scott,Culp,Friendly Bike Shop,scott3@adventure-works.com,119-555-0167,29689,750 Lakeway Dr,Bellingham,United States,98225
+Vamsi,Kuppa,Metal Clearing House,vamsi1@adventure-works.com,290-555-0196,29928,3255 Front Street West,Vancouver,Canada,M4B 1V6
+Scott,Cooper,Vehicle Shop,scott2@adventure-works.com,773-555-0182,29682,Pavillion @ Redlands,Redlands,United States,92373
+Aidan,Delaney,Paint Supply,aidan0@adventure-works.com,358-555-0188,29702,Corporate Office,Garland,United States,75040
+Robert,Barker,Kickstand Sellers,robert3@adventure-works.com,241-555-0112,29536,6789 Warren Road,Westland,United States,48185
+Daniel,Blanco,Nice Bikes,daniel0@adventure-works.com,221-555-0167,29530,Suite 800 2530 Slater Street,Ottawa,Canada,K4B 1T7
+Pat,Coleman,Machines & Cycles Store,pat2@adventure-works.com,292-555-0128,29671,25245 Rue Sherbrooke Ouest,Montreal,Canada,H1Y 2H5
+Walter,Mays,Sports Products Store,walter1@adventure-works.com,245-555-0191,29975,Po Box 252525,Santa Ana,United States,92701
+Brad,Sutton,Honest Repair Service,brad0@adventure-works.com,688-555-0115,30051,Three Rivers Mall,Kelso,United States,98626
+Marjorie,Lee,Go-cart and Bike Specialists,marjorie0@adventure-works.com,306-555-0166,29937,2509 W. Frankford,Carrollton,United States,75006
+Robert,Stotka,Gift and Toy Store,robert12@adventure-works.com,493-555-0185,30039,Sports Stores @ Tuscola,Tuscola,United States,61953
+Marvin,Allen,Mountain Toy Store,marvin0@adventure-works.com,447-555-0110,29508,First Colony Mall,Sugar Land,United States,77478
+Cecil,Allison,Designated Distributors,cecil0@adventure-works.com,699-555-0155,29510,254 Colonnade Road,Nepean,Canada,K2J 2W5
+Joseph,Castellucio,Corner Bicycle Supply,joseph1@adventure-works.com,180-555-0114,29639,2511 Baker Road,Vancouver,Canada,M4B 1V7
+Garth,Fort,Basic Sports Equipment,garth0@adventure-works.com,768-555-0125,29757,3250 Baldwin Park Blvd,Baldwin Park,United States,91706
+Peter,Houston,Local Sales and Rental,peter3@adventure-works.com,632-555-0171,29854,1200 First Ave.,Joliet,United States,60433
