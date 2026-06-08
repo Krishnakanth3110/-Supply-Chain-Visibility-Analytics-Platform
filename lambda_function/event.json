@@ -1,0 +1,28 @@
+{
+    "version": "0",
+    "id": "a04e6a49-120a-f01f-83f1-494584492163",
+    "detail-type": "Object Created",
+    "source": "aws.s3",
+    "account": "586794480834",
+    "time": "2025-03-20T13:04:04Z",
+    "region": "us-east-2",
+    "resources": [
+        "arn:aws:s3:::kkrbucket3110"
+    ],
+    "detail": {
+        "version": "0",
+        "bucket": {
+            "name": "kkrbucket3110"
+        },
+        "object": {
+            "key": "restricted-folder/data/output_data_2025-03-22.zip",
+            "size": 120,
+            "etag": "a8e475d25e63a09cee0ac93bca034655",
+            "sequencer": "0067DC1244675F2FA4"
+        },
+        "request-id": "RP329MEXNSPD2VFA",
+        "requester": "586794480834",
+        "source-ip-address": "106.51.172.255",
+        "reason": "PutObject"
+    }
+}
